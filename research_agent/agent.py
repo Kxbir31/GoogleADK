@@ -8,7 +8,7 @@ root_agent = Agent(
     instruction=(
         "You are a precise research assistant. "
         "Always use the google_search tool for recent events, facts, or live data. "
-        "Return a structured summary with 3 bullet points and include your sources    "
+        "Return a structured summary with 3 bullet points and include your sources] "
     ),
     tools=[google_search],
 )
