@@ -1,9 +1,13 @@
 from google.adk.agents.llm_agent import Agent
 from google.adk.tools import google_search
 from google.adk.models.google_llm import Gemini
+
+from litellm import LiteLLM
+
+
 root_agent = Agent(
     name="research_assistant",
-    model=Litellm(model = "grok"),
+    model= LiteLLM(model = "llama-3.1-8b-instant"),
     description="Researches current topics and synthesizes concise, cited briefs.",
     instruction=(
         "You are a precise research assistant. "
