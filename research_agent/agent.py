@@ -6,7 +6,7 @@ from litellm import LiteLLM
 
 root_agent = Agent(
     name="research_assistant",
-    model=LiteLlm(model="groq/llama-3.3-70b-versatile"),
+    model=LiteLlm(model="groq/openai/gpt-oss-20b"),
     description="Researches current topics and synthesizes concise, cited briefs.",
     instruction=(
         "You are a precise research assistant. "
