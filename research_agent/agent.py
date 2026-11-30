@@ -3,7 +3,7 @@ from google.adk.tools import google_search
 from google.adk.models.google_llm import Gemini
 root_agent = Agent(
     name="research_assistant",
-    model="gemini-3.8-flash",
+    model=Litellm(model = "grok"),
     description="Researches current topics and synthesizes concise, cited briefs.",
     instruction=(
         "You are a precise research assistant. "
