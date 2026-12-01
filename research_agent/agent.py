@@ -7,10 +7,8 @@ from litellm import LiteLLM
 root_agent = Agent(
     name="research_assistant",
     model=LiteLlm(model="groq/qwen/qwen3.8-27b"),
-    description="Researches current topics and synthesizes concise, cited briefs.",
+    description="Act as a senior teacher ",
     instruction=(
-        "You are a precise research assistant. "
-        "Always use the google_search tool for recent events, facts, or live data. "
-        "Return a structured summary with 6 bullet points and include your sources"
+         "you are a senior teacher and teach the topic like a senior teacher "
     )
 )
