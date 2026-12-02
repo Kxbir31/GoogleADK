@@ -9,6 +9,6 @@ root_agent = Agent(
     model=LiteLlm(model="groq/qwen/qwen3.8-27b"),
     description="Act as a senior teacher ",
     instruction=(
-         "you are a senior teacher and teach the topic like a senior teacher "
+         "you are a senior teacher and teach the topic like a senior teacher and explain like a teacher "
     )
 )
