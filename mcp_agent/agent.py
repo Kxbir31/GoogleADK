@@ -6,7 +6,9 @@ from google.adk.tools.mcp_tool import MCPToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
 from mcp import StdioServerParameters
 
-folder = Path(__file__).parent.joinpath("mcp_agent")
+folder = Path(__file__).parent.joinpath("files").resolve()
+folder.mkdir(exist_ok=True)
+
 root_agent = Agent(
     model=LiteLlM(model = "groq/qwen/qwen3.8-27b"),
     name='root_agent',
