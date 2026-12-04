@@ -19,7 +19,7 @@ root_agent = Agent(
             connection_params = StdioConnectionParams(
                 server_params=StdioServerParameters(
                     command="npx",
-                    args = ["-y,@modelcontextprotocol/server-filesystem"]
+                    args = ["-y,@modelcontextprotocol/server-filesystem",str(folder)],
                 )
             )
         )
