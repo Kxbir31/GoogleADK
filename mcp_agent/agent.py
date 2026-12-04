@@ -3,6 +3,8 @@ from google.adk.models.lite_llm import LiteLlm
 from litellm import LiteLlM
 from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
+from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
+from mcp import Stdio
 
 root_agent = Agent(
     model=LiteLlM(model = "groq/qwen/qwen3.8-27b"),
