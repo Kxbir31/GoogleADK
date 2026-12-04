@@ -11,7 +11,7 @@ folder.mkdir(exist_ok=True)
 
 root_agent = Agent(
     model=LiteLlM(model = "groq/qwen/qwen3.8-27b"),
-    name='root_agent',
+    name='file_system',
     description='A helpful assistant for user questions.',
     instruction='Answer user questions to the best of your knowledge',
 )
