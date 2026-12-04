@@ -4,6 +4,7 @@ from google.adk.models.google_llm import Gemini
 from google.adk.models.lite_llm import LiteLlm
 from litellm import LiteLLM
 
+
 root_agent = Agent(
     name="research_assistant",
     model=LiteLlm(model="groq/qwen/qwen3.8-27b"),
