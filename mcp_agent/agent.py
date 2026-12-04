@@ -10,8 +10,11 @@ folder = Path(__file__).parent.joinpath("files").resolve()
 folder.mkdir(exist_ok=True)
 
 root_agent = Agent(
+    name='filesystem_agent',
     model=LiteLlM(model = "groq/qwen/qwen3.8-27b"),
-    name='file_system',
     description='A helpful assistant for user questions.',
     instruction='Answer user questions to the best of your knowledge',
+    tools = (
+        
+    )
 )
