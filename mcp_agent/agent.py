@@ -4,7 +4,7 @@ from litellm import LiteLlM
 from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
-from mcp import Stdio
+from mcp import StdioServerParameters
 
 root_agent = Agent(
     model=LiteLlM(model = "groq/qwen/qwen3.8-27b"),
