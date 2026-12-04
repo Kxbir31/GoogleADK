@@ -1,7 +1,7 @@
 from google.adk.agents.llm_agent import Agent
 from google.adk.models.lite_llm import LiteLlm
 from litellm import LiteLlM
-from google.adk.mcp.tools import McpToolSet
+from google.adk.tools.mcp_tools import McpToolSet
 
 root_agent = Agent(
     model=LiteLlM(model = "groq/qwen/qwen3.8-27b"),
