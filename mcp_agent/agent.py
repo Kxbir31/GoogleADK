@@ -39,7 +39,7 @@ root_agent = Agent(
             connection_params = StreamableHTTPConnectionParams(
                 url="https://api.githubcopilot.com/mcp/",
                 headers={
-                    "Authorization":f"Bearer {github_token}",
+                    "Authorization" : f"Bearer {github_token}",
                 }
             )
         )
