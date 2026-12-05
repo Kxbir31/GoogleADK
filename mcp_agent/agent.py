@@ -2,6 +2,7 @@ from importlib.metadata import files
 
 from google.adk.agents.llm_agent import Agent
 from google.adk.models.lite_llm import LiteLlm
+from google.adk.tools import google_search
 from litellm import LiteLLM
 from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
@@ -17,7 +18,7 @@ root_agent = Agent(
     name='filesystem_agent',
     model=LiteLlm(model ="groq/qwen/qwen3.8-27b"),
     instruction=f"help user manage files in {folder}. use absolute paths. ",
-    tools = [
+    tools = [ google_search,
         MCPToolset(
             connection_params = StdioConnectionParams(
                 server_params=StdioServerParameters(
