@@ -1,5 +1,6 @@
+import os
 from importlib.metadata import files
-
+from dotenv import load_dotenv
 from google.adk.agents.llm_agent import Agent
 from google.adk.models.lite_llm import LiteLlm
 from google.adk.tools import google_search
@@ -8,7 +9,8 @@ from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
 from mcp import StdioServerParameters
-load dotenv()
+load_dotenv()
+github_token = os.getenv("GITHUB_TOKEN")
 
 folder = Path(__file__).parent.joinpath("files").resolve()
 folder.mkdir(exist_ok=True)
