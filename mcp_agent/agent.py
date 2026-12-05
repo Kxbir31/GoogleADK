@@ -6,7 +6,7 @@ from google.adk.models.lite_llm import LiteLlm
 from google.adk.tools import google_search
 from litellm import LiteLLM
 from pathlib import Path
-from google.adk.tools.mcp_tool import MCPToolset
+from google.adk.tools.mcp_tool import MCPToolset, StreamableHTTPConnectionParams
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
 from mcp import StdioServerParameters
 from mcp.client.streamable_http import streamable_http_client
@@ -36,7 +36,9 @@ root_agent = Agent(
             )
         ),
         MCPToolset(
-            connection_params = streamableconnection()
+            connection_params = StreamableHTTPConnectionParams(
+                url="https://api.githubcopilot.com/mcp"
+            )
         )
     ]
 )
