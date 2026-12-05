@@ -16,7 +16,7 @@ folder.mkdir(exist_ok=True)
 
 root_agent = Agent(
     name='filesystem_agent',
-    model=LiteLlm(model ="groq/openai/gpt-oss-safeguard-20b"),
+    model=LiteLlm(model ="groq/openai/gpt-oss-20b"),
     instruction=f"help user manage files in {folder}. use absolute paths. ",
     tools = [
         MCPToolset(
