@@ -20,7 +20,8 @@ folder.mkdir(exist_ok=True)
 root_agent = Agent(
     name='filesystem_agent',
     model=LiteLlm(model ="groq/openai/gpt-oss-20b"),
-    instruction=f"""You have acess to github""",
+    instruction=f"""You have access to filesystem and github mcp server.
+                    use the thier tools to manage the files and github workflows""",
     tools = [
         MCPToolset(
             connection_params = StdioConnectionParams(
