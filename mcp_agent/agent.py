@@ -2,7 +2,7 @@ from importlib.metadata import files
 
 from google.adk.agents.llm_agent import Agent
 from google.adk.models.lite_llm import LiteLlm
-from litellm import LiteLlM
+from litellm import LiteLLM
 from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
