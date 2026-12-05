@@ -21,7 +21,8 @@ root_agent = Agent(
     name='filesystem_agent',
     model=LiteLlm(model ="groq/openai/gpt-oss-20b"),
     instruction=f"""You have access to filesystem and github mcp server.
-                    use the thier tools to manage the files and github workflows""",
+                    use the thier tools to manage the files and github workflows.
+                    local files are present in {folder}. use absolute filepaths for filesystem operations""",
     tools = [
         MCPToolset(
             connection_params = StdioConnectionParams(
