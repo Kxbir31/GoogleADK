@@ -8,6 +8,7 @@ from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
 from mcp import StdioServerParameters
+load dotenv()
 
 folder = Path(__file__).parent.joinpath("files").resolve()
 folder.mkdir(exist_ok=True)
