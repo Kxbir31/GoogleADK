@@ -9,6 +9,8 @@ from pathlib import Path
 from google.adk.tools.mcp_tool import MCPToolset
 from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
 from mcp import StdioServerParameters
+from mcp.client.streamable_http import streamable_http_client
+
 load_dotenv()
 github_token = os.getenv("GITHUB_TOKEN")
 
@@ -29,8 +31,12 @@ root_agent = Agent(
                 server_params=StdioServerParameters(
                     command="npx",
                     args = ["-y","@modelcontextprotocol/server-filesystem",str(folder)],
-                )
+                ),
+
             )
+        ),
+        MCPToolset(
+            connection_params = streamableconnection()
         )
     ]
 )
