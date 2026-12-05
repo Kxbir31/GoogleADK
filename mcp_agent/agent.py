@@ -16,11 +16,11 @@ folder.mkdir(exist_ok=True)
 
 root_agent = Agent(
     name='filesystem_agent',
-    model=LiteLlm(model ="groq/openai/gpt-oss-20b",
+    model=LiteLlm(model ="groq/qwen/qwen3.8-27b",
                   extra_body={"tools": [{"type": "browser_search"}]},
                   ),
     instruction=f"help user manage files in {folder}. use absolute paths. ",
-    tools = [ google_search,
+    tools = [
         MCPToolset(
             connection_params = StdioConnectionParams(
                 server_params=StdioServerParameters(
